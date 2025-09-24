@@ -21,7 +21,7 @@
 - [Tijdsberekening](#tijdsberekening)
 - [Business Value](#business-value)
 - [Scrum Poker](#scrum-poker)
-- [Gebruik van Azure Boards](#gebruik-van-azure-boards)
+- [Gebruik van Github Project Boards](#Gebruik-van-github-Project-boards)
 - [Sprintplanningen (Sprint 0 t/m 7)](#sprintplanningen-sprint-0-tm-7)
 - [Sprint Reviews — samenvattingen](#sprint-reviews--samenvattingen)
 - [Retrospectives](#retrospectives)
