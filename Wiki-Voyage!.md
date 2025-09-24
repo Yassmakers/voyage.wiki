@@ -30,7 +30,7 @@
 ---
 
 ## Inleiding
-Dit document geeft een overzicht van sprintplanningen en -reviews voor **Voyage**. We beschrijven doelen, taken en bijzonderheden per sprint, inclusief op te leveren documentatie en behaalde resultaten. Daarnaast lichten we onze **Definition of Done**, **Acceptatiecriteria**, **MoSCoW-prioritering**, **Business Value**, **Story Points**, **Value Areas** en het gebruik van **Azure Boards** toe.
+Dit document geeft een overzicht van sprintplanningen en -reviews voor **Voyage**. We beschrijven doelen, taken en bijzonderheden per sprint, inclusief op te leveren documentatie en behaalde resultaten. Daarnaast lichten we onze **Definition of Done**, **Acceptatiecriteria**, **MoSCoW-prioritering**, **Business Value**, **Story Points**, **Value Areas** en het gebruik van **Github Boards** toe.
 
 De context van Voyage:
 - Een **PWA** voor groepsreizen.  
