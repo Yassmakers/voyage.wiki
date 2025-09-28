@@ -5,7 +5,7 @@
 **Uitgave:** 22-09-2025
 **Adres & contact:** Stadhuisstraat 18, 1315 HA Almere · T: 088 469 6600 · www.windesheim.nl  
 **Auteurs:** Yassine Messaoudi (s1188088), Sedäle Hoogvliets (s1175387) 
-**Coach:** Rob 
+**Coach:** Rob Kaesehagen
 
 > Dit document beschrijft hoe we Scrum toepassen in het **Voyage**-project: een PWA voor groepsreizen waarin je samen een trip plant, activiteiten kiest en een gedeeld reisschema (itinerary) opbouwt.
 
