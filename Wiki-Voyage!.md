@@ -25,7 +25,7 @@
 - [Sprintplanningen (Sprint 0 t/m 7)](#sprintplanningen-sprint-0-tm-7)
 - [Sprint Reviews — samenvattingen](#sprint-reviews--samenvattingen)
 - [Retrospectives](#retrospectives)
-- [Backlog Export](#backlog-export)
+
 
 ---
 
@@ -196,11 +196,6 @@ Bij elk item tonen we: titel, beschrijving, MoSCoW, SP, Business Value, Value Ar
 
 ## Retrospectives
 **Retrospective Sprint 0 — Summary**
-- **Keep:** sprintdoelen (3 votes), sprintreviews met demo’s (2).  
-- **Add:** meer samen doen (4).  
-- **Less:** minder discussies (1), sprint afraffelen (3).  
-- **More:** meer automatiseren van deployments (3).  
-- **Work items:** —  
 
 ---
 
