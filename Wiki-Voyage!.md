@@ -166,9 +166,8 @@ Techniek om Story Points te schatten. Ieder kiest onafhankelijk (bijv. 1, 2, 3, 
 We hanteren de volgende statussen:
 1. **No Status/Ideas/Placeholder** — ruwe concepten.  
 2. **Backlog To‑Do** — gepland, klaar om op te pakken.  
-3. **Committed** — in uitvoering.  
-4. **Impediment** — geblokkeerd.  
-5. **Testing** — in (e2e) testfase.  
+3. **In progress** — in uitvoering.  
+5. **In review (Testing)** — in (e2e) testfase.  
 6. **Done** — afgerond (voldoet aan DoD).
 
 Bij elk item tonen we: titel, beschrijving, MoSCoW, SP, Business Value, Value Area, acceptatiecriteria en links naar PR’s/builds.
