@@ -147,11 +147,11 @@ Items met hoge waarde en lagere SP gaan eerder de sprint in.
 
 ### Hoe passen wij Business Value toe?
 We geven elk item een categorie:
-- **Grote waarde**  
-- **Goede waarde**  
-- **Redelijke waarde**  
-- **Weinig waarde**  
-- **Geen waarde**
+- **Grote waarde** 4  
+- **Goede waarde**  3
+- **Redelijke waarde** 2 
+- **Weinig waarde**  1
+- **Geen waarde** 0
 
 ---
 
